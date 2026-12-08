@@ -1,0 +1,5 @@
+ecmwf-opendata
+eccodes
+netCDF4
+numpy
+requests
