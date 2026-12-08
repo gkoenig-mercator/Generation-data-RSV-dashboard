@@ -43,3 +43,28 @@ Files go to `<output>/<YYYYMMDD_HHZ>/`, one file per variable. The two wind comp
 The output folder appears only after the whole run succeeds.
 
 Data: ECMWF Open Data, CC BY 4.0.
+
+## Common commands
+
+We use the 5 following commands to generate all the data necessary for each update:
+
+1. Wind
+```bash
+python forecast.py --vars 10u 10v  --hours 360 --include-past --output wind
+```
+2. Temperature
+```bash
+python forecast.py --vars 2t  --hours 360 --include-past --output 2t
+```
+3. Wind Gust
+ ```bash
+python forecast.py --vars 10fg --hours 360 --include-past --output 10fg
+```
+4. Sea Level Pressure
+ ```bash
+python forecast.py --vars msl --hours 360 --include-past --output msl
+```
+5. Total Precipitation
+  ```bash
+python forecast.py --vars tp --hours 360 --include-past --output tp
+```  
